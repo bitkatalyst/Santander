@@ -894,16 +894,16 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/SerenaKit/SantanderWrappers";
 			requirement = {
-				branch = main;
-				kind = branch;
+				kind = revision;
+				revision = 23316a122ce4688bbbbc738a4aff64c4025b489a;
 			};
 		};
 		CED78C4628FDEC610097D2C5 /* XCRemoteSwiftPackageReference "SantanderWrappers" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/SerenaKit/SantanderWrappers";
 			requirement = {
-				branch = main;
-				kind = branch;
+				kind = revision;
+				revision = 23316a122ce4688bbbbc738a4aff64c4025b489a;
 			};
 		};
 		CEDAF41E28C36B2900DF03E6 /* XCRemoteSwiftPackageReference "Runestone" */ = {
