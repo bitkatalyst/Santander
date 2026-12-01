@@ -24,6 +24,8 @@ jobs:
 
       - name: Build IPA
         run: |
+          # Keep Xcode output visible when the build fails.
+          sed -i '' 's/xcodebuild -quiet/xcodebuild/' Makefile
           make
 
       - name: Upload build outputs
